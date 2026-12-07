@@ -1,12 +1,12 @@
 {
   "meta": {
-    "snapshot_date": "2026-11-23",
+    "snapshot_date": "2026-12-07",
     "site_count": 108,
     "crawler_count": 20,
     "cadence_days": 14,
-    "generated_at": "2026-11-23T09:02:08.768003+01:00"
+    "generated_at": "2026-12-07T09:02:07.207644+01:00"
   },
-  "headline": "Snapshot 2026-11-23: 21 Veränderungen auf 3 Sites.",
+  "headline": "Snapshot 2026-12-07: 31 Veränderungen auf 3 Sites.",
   "by_category": [
     {
       "category": "brand",
@@ -29,13 +29,13 @@
     {
       "category": "publisher_open",
       "label": "Publisher (frei)",
-      "block_share": 0.3,
+      "block_share": 0.3208,
       "site_count": 24
     },
     {
       "category": "publisher_paywall",
       "label": "Paywall-Publisher",
-      "block_share": 0.5826,
+      "block_share": 0.5804,
       "site_count": 23
     }
   ],
@@ -43,8 +43,8 @@
     {
       "crawler_id": "ccbot",
       "label": "ccbot",
-      "block_share": 0.4259,
-      "blocked_sites": 46,
+      "block_share": 0.4352,
+      "blocked_sites": 47,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "Common Crawl"
@@ -52,8 +52,8 @@
     {
       "crawler_id": "bytespider",
       "label": "bytespider",
-      "block_share": 0.4167,
-      "blocked_sites": 45,
+      "block_share": 0.4259,
+      "blocked_sites": 46,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "ByteDance"
@@ -61,8 +61,8 @@
     {
       "crawler_id": "claudebot",
       "label": "claudebot",
-      "block_share": 0.4074,
-      "blocked_sites": 44,
+      "block_share": 0.4167,
+      "blocked_sites": 45,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "Anthropic"
@@ -70,8 +70,8 @@
     {
       "crawler_id": "applebot_extended",
       "label": "applebot_extended",
-      "block_share": 0.3981,
-      "blocked_sites": 43,
+      "block_share": 0.4074,
+      "blocked_sites": 44,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "Apple"
@@ -79,8 +79,8 @@
     {
       "crawler_id": "gptbot",
       "label": "gptbot",
-      "block_share": 0.3704,
-      "blocked_sites": 40,
+      "block_share": 0.3796,
+      "blocked_sites": 41,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "OpenAI"
@@ -88,8 +88,8 @@
     {
       "crawler_id": "meta_external",
       "label": "meta_external",
-      "block_share": 0.3611,
-      "blocked_sites": 39,
+      "block_share": 0.3704,
+      "blocked_sites": 40,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "Meta"
@@ -106,8 +106,8 @@
     {
       "crawler_id": "amazonbot",
       "label": "amazonbot",
-      "block_share": 0.3148,
-      "blocked_sites": 34,
+      "block_share": 0.3241,
+      "blocked_sites": 35,
       "bot_category": "scraper",
       "honors_robots": true,
       "provider": "Amazon"
@@ -167,6 +167,15 @@
       "provider": "Mistral AI"
     },
     {
+      "crawler_id": "meta_externalfetcher",
+      "label": "meta_externalfetcher",
+      "block_share": 0.2222,
+      "blocked_sites": 24,
+      "bot_category": "assistant",
+      "honors_robots": true,
+      "provider": "Meta"
+    },
+    {
       "crawler_id": "duckassistbot",
       "label": "duckassistbot",
       "block_share": 0.213,
@@ -176,13 +185,13 @@
       "provider": "DuckDuckGo"
     },
     {
-      "crawler_id": "meta_externalfetcher",
-      "label": "meta_externalfetcher",
-      "block_share": 0.213,
-      "blocked_sites": 23,
-      "bot_category": "assistant",
+      "crawler_id": "google_cloudvertexbot",
+      "label": "google_cloudvertexbot",
+      "block_share": 0.2037,
+      "blocked_sites": 22,
+      "bot_category": "agent",
       "honors_robots": true,
-      "provider": "Meta"
+      "provider": "Google"
     },
     {
       "crawler_id": "oai_searchbot",
@@ -192,15 +201,6 @@
       "bot_category": "search",
       "honors_robots": true,
       "provider": "OpenAI"
-    },
-    {
-      "crawler_id": "google_cloudvertexbot",
-      "label": "google_cloudvertexbot",
-      "block_share": 0.1944,
-      "blocked_sites": 21,
-      "bot_category": "agent",
-      "honors_robots": true,
-      "provider": "Google"
     },
     {
       "crawler_id": "google_agent",
@@ -440,9 +440,26 @@
         "publisher_open": 0.3,
         "publisher_paywall": 0.5826
       }
+    },
+    {
+      "date": "2026-12-07",
+      "by_category": {
+        "brand": 0.0132,
+        "ecommerce": 0.0375,
+        "platform": 0.5733,
+        "publisher_open": 0.3208,
+        "publisher_paywall": 0.5804
+      }
     }
   ],
   "runs": [
+    {
+      "date": "2026-12-07",
+      "changes": 31,
+      "sites_changed": 3,
+      "summary": "31 Veränderungen auf 3 Sites (Mercedes-Benz, Fox News, NZZ).",
+      "commentary": null
+    },
     {
       "date": "2026-11-23",
       "changes": 21,
