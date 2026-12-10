@@ -6,13 +6,14 @@
  *
  * Reihenfolge: seitenspezifischer Inhalt (Slot, z.B. Zitat oder Perspektiven
  * als Blätter) → Abschluss «25 Minuten Kennenlernen» (alle Seiten ausser
- * Kontakt) → Newsletter-Zeile → Fuss.
+ * Kontakt) → Newsletter-Zeile → Fuss (Footer.astro).
  *
  * Farben nach Regel 6 des Entwurfs: Text Weiss, Nebentext Rosé, Links und
  * Fokus Safran. Coral steht hier nur als Knopf.
  */
 import { kontakt } from '../data/pages/kontakt';
 import type { TextItem } from '../data/pages/types';
+import Footer from './Footer.astro';
 import RichText from './RichText.astro';
 
 interface Props {
@@ -31,7 +32,6 @@ if (!termin?.cta) {
 const cta = termin.cta;
 
 const inhalt = Astro.slots.has('default') ? (await Astro.slots.render('default')).trim() : '';
-const year = new Date().getFullYear();
 ---
 
 <div class="sockel">
@@ -52,16 +52,7 @@ const year = new Date().getFullYear();
     <a href="/kontakt/#newsletter">Newsletter abonnieren &rarr;</a>
   </div>
 
-  <footer class="container fuss">
-    <p>&copy; {year} fumu GmbH, Zürich</p>
-    <nav class="fuss-nav" aria-label="Fuss">
-      <a href="/ai-crawler-radar/">AI-Crawler-Radar</a>
-      <a href="/impressum/">Impressum</a>
-      <a href="/datenschutz/">Datenschutz</a>
-      <a href="/agb/">AGB</a>
-      <a href="mailto:hello@fumu.ch">hello@fumu.ch</a>
-    </nav>
-  </footer>
+  <Footer />
 </div>
 
 <style>
@@ -148,37 +139,6 @@ const year = new Date().getFullYear();
   .newsletter-zeile a {
     font-weight: 600;
     white-space: nowrap;
-  }
-
-  .fuss {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--space-md) var(--space-lg);
-    padding-top: 28px;
-    padding-bottom: 48px;
-    font-size: 14px;
-    color: var(--color-blush);
-    border-top: 1px solid var(--color-plum-line);
-  }
-
-  .fuss p {
-    margin: 0;
-  }
-
-  .fuss-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-sm) 24px;
-  }
-
-  .fuss-nav a {
-    text-decoration: none;
-  }
-
-  .fuss-nav a:hover {
-    text-decoration: underline;
   }
 
   @media (max-width: 860px) {

@@ -1,0 +1,115 @@
+---
+/**
+ * Site footer: an overview of the whole website in columns, below a fine
+ * line only the copyright. Columns and links live in src/data/footer.ts;
+ * pillars and themes expand from the content. No JavaScript.
+ *
+ * Sits at the bottom of the plum base (Sockel.astro), so the colours follow
+ * rule 6 of the design: column titles in blush, links in saffron (--link).
+ */
+import { getCollection } from 'astro:content';
+import { footer, resolveFooter, themeLinks } from '../data/footer';
+import { pillarPath, pillars } from '../data/pillars';
+import { series } from '../data/series';
+import { isPublished } from '../lib/published';
+
+const published = await getCollection('perspektiven', isPublished);
+const columns = resolveFooter(footer, {
+  pillars: pillars.map(p => ({ href: pillarPath(p), label: p.label })),
+  themes: themeLinks(series, published.map(p => p.data.series)),
+});
+
+const current = Astro.url.pathname;
+const year = new Date().getFullYear();
+---
+
+<footer>
+  <nav class="container footer-columns" aria-label="Fusszeile" style={`--columns: ${columns.length}`}>
+    {columns.map((column, i) => (
+      <div class="footer-column">
+        <h2 id={`fusszeile-${i}`}>{column.title}</h2>
+        <ul aria-labelledby={`fusszeile-${i}`}>
+          {column.links.map(link => (
+            <li>
+              <a
+                href={link.href}
+                aria-current={link.href === current ? 'page' : undefined}
+                target={link.external ? '_blank' : undefined}
+                rel={link.external ? 'noopener' : undefined}
+              >{link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </nav>
+  <p class="container copy">&copy; {year} fumu GmbH, Zürich</p>
+</footer>
+
+<style>
+  /* Both lines sit on .container elements, so they span the side margins
+     like the other hairlines of the plum base. */
+  .footer-columns {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), auto);
+    justify-content: space-between;
+    gap: var(--space-lg);
+    padding-top: 40px;
+    padding-bottom: var(--space-xl);
+    border-top: 1px solid var(--color-plum-line);
+  }
+
+  h2 {
+    margin: 0 0 var(--space-md);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-blush);
+  }
+
+  ul {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover,
+  a[aria-current='page'] {
+    text-decoration: underline;
+  }
+
+  .copy {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: var(--space-md);
+    padding-bottom: 48px;
+    border-top: 1px solid var(--color-plum-line);
+    font-size: 14px;
+    color: var(--color-blush);
+  }
+
+  /* Four columns still fit on a tablet in portrait; two only on phones. */
+  @media (max-width: 640px) {
+    .footer-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      justify-content: stretch;
+      gap: var(--space-lg) var(--space-md);
+    }
+  }
+</style>
