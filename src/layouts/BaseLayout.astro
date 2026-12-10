@@ -61,6 +61,7 @@ const organizationLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'fumu',
+  legalName: 'fumu GmbH',
   url: siteUrl,
   logo: `${siteUrl}/favicon-32x32.png`,
   description: 'Beratung für KI-Transformation in Medien, Marketing und Werbung',
@@ -75,9 +76,12 @@ const organizationLd = {
   },
   areaServed: { '@type': 'GeoShape', name: 'DACH' },
   knowsAbout: ['KI-Transformation', 'Künstliche Intelligenz', 'Digital Advertising', 'AdTech', 'MarTech', 'Programmatic Advertising'],
+  // Profile derselben Firma anderswo. Zefix ist der Eintrag im Handelsregister
+  // (UID CHE-185.385.795), wie auf onelog.ch (Jochen, 2026-12-10).
   sameAs: [
     'https://maps.google.com/?cid=17915819491341643343',
     'https://www.linkedin.com/company/fumu-gmbh/',
+    'https://www.zefix.ch/de/search/entity/list/firm/1691563',
   ],
 };
 
