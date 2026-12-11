@@ -31,7 +31,7 @@ fumu verbindet Strategie, Organisation und Technologie – damit aus technologis
 
 ## Seiten
 
-- [Was wir tun](https://fumu.ch/was-wir-tun/): Strategieberatung, Technologie-Evaluation, Organisationsentwicklung, Interim Leadership${pillarList}
+- [Was wir tun](https://fumu.ch/was-wir-tun/): Beratung für KI-Transformation, Technologie-Evaluation, Organisationsentwicklung, Interim Leadership${pillarList}
 - [Über fumu](https://fumu.ch/about/): Wer wir sind und wie wir arbeiten
 - [Perspektiven](https://fumu.ch/perspektiven/): Analysen und Einordnungen zu Technologie, Medien und digitaler Werbung
 - [Kontakt & Newsletter](https://fumu.ch/kontakt/): Unverbindliches Erstgespräch vereinbaren – und Newsletter-Anmeldung (AdTech, MarTech, AI-Integration)

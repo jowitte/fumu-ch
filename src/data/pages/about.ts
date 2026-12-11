@@ -21,7 +21,7 @@ export const about: PageContent = {
           tag: 'Strategie & Umsetzungsbegleitung',
           image: '/images/jochen-witte.jpg',
           anchor: 'jochen-witte',
-          body: 'Digital seit 1998 – Startup-Gründer, Technologie-Chef in Medienhäusern, Strategieberater und AdTech-Experte. Systemische Ausbildung. Konzeption, Projektsteuerung, Sparring.',
+          body: 'Digital seit 1998 – Startup-Gründer, Technologie-Chef in Medienhäusern, Berater und AdTech-Experte. Systemische Ausbildung. Konzeption, Projektsteuerung, Sparring.',
           links: [linkedin('https://www.linkedin.com/in/jochenwitte/')],
         },
         {
