@@ -4,7 +4,7 @@ description: "Datenschutzerklärung der fumu GmbH, Zürich"
 order: 9
 ---
 
-Stand: Mai 2026
+Stand: Dezember 2026
 
 ## 1. Verantwortliche Stelle
 
@@ -42,13 +42,15 @@ Für die Anmeldung verwenden wir das Double-Opt-in-Verfahren: Nach Eingabe Ihrer
 
 Rechtsgrundlage ist Ihre Einwilligung (Art. 31 Abs. 1 DSG; Art. 6 Abs. 1 lit. a DSGVO). Sie können den Newsletter jederzeit abbestellen – über den Abmeldelink am Ende jeder Newsletter-Mail oder per Nachricht an hello@fumu.ch. Mit der Abmeldung widerrufen Sie zugleich Ihre Einwilligung; die Rechtmässigkeit der bis dahin erfolgten Verarbeitung bleibt unberührt.
 
+Kunden, Partnern und Geschäftskontakten schreiben wir gelegentlich auch ohne Anmeldung, zum Beispiel zu Weihnachten. Dafür speichern wir Name und E-Mail-Adresse bei MailerLite. Rechtsgrundlage ist unser berechtigtes Interesse an der Pflege der Geschäftsbeziehung; abmelden können Sie sich jederzeit über den Link in jeder Mail.
+
 ## 3. Weitergabe an Dritte
 
 Wir geben personenbezogene Daten nur weiter, wenn dies für den Betrieb der Website technisch nötig ist:
 
 - **Netlify** (Hosting): Verbindungsdaten bei Seitenaufruf
 - **Cloudflare** (CDN, Reverse-Proxy, Bot-Schutz, Web Analytics): Verbindungsdaten zur sicheren Auslieferung und aggregierte Nutzungsstatistiken
-- **MailerLite** (Newsletter-Versand, nur bei Anmeldung): E-Mail-Adresse sowie Anmelde- und Bestätigungszeitpunkt
+- **MailerLite** (Newsletter-Versand): E-Mail-Adresse sowie Anmelde- und Bestätigungszeitpunkt, bei Geschäftskontakten Name und E-Mail-Adresse
 
 Eine Weitergabe zu Werbezwecken oder an sonstige Dritte findet nicht statt.
 
